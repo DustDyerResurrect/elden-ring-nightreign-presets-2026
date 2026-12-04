@@ -1,0 +1,11 @@
+{
+  "autoload": {
+    "psr-4": {
+      "EldenRingNightreignPresets2026": "app/"
+    }
+  },
+  "require": {
+    "php": ">=8.0"
+  },
+  "mark": "page-p7bc-a2ea6a"
+}
