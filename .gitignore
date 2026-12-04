@@ -1,0 +1,7 @@
+# p7bc-a2ea6a
+*.class
+*.log
+*.egg-info/
+.idea/
+.venv/
+# page-p7bc-a2ea6a
